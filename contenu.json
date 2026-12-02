@@ -1,0 +1,908 @@
+{
+ "titre": "Douze vélos, ton œil décide",
+ "chapo": "Jusqu'à 1 200 €, vraies photos, stats, et une note sur 10 avec la grille déduite de tes critères. Fais défiler, garde-en deux.",
+ "meta": "Galerie · 2 décembre 2026 · 12 vélos",
+ "img": "img/",
+ "photo_une": {
+  "src": "state-volt-roule.jpg",
+  "cap": "State Black Label v3 Volt, en roulant. Photo State Bicycle Co."
+ },
+ "hook": "Tout se joue dans le cadre. Regarde-les en vrai.",
+ "chapitres": [
+  {
+   "titre": "La grille",
+   "accroche": "Une note sur 10, avec les poids déduits de ce que tu m'as dit. Change-les si tu veux.",
+   "paras": [
+    "Design pèse le plus : tes quatre photos disent cadre d'une couleur ou alu brut, tubes aéro, roues hautes, composants noirs. Puis la légèreté, la rareté à Paris, la vitesse, le quotidien (freins, pneus, entretien) et le prix.",
+    "Les prix sont ceux des sites ce soir ; les poids viennent des marques, en taille M. Les photos de rue viennent de propriétaires sur Pedalroom : ce sont souvent des versions plus anciennes du même cadre."
+   ],
+   "chiffre": {
+    "v": "35 %",
+    "t": "du score pour le design, parce que tout se joue dans le cadre."
+   },
+   "tableau": {
+    "cols": [
+     "Critère",
+     "Poids"
+    ],
+    "rows": [
+     [
+      "Design",
+      "35 %"
+     ],
+     [
+      "Légèreté",
+      "20 %"
+     ],
+     [
+      "Rareté à Paris",
+      "15 %"
+     ],
+     [
+      "Vitesse",
+      "10 %"
+     ],
+     [
+      "Quotidien",
+      "10 %"
+     ],
+     [
+      "Prix",
+      "10 %"
+     ]
+    ]
+   },
+   "note": "Sites fermés aux robots ce soir : Santafixie et Decathlon. Les vélos qu'on ne trouve que là (Derail, Finna) sont sortis de la galerie faute de photos ; le Raval n'a que des photos de rue."
+  },
+  {
+   "titre": "State v3",
+   "accroche": "State 6061 Black Label v3 : la silhouette de ta photo 4, en quatre robes.",
+   "paras": [
+    "Alu 6061 hydroformé, fourche carbone peinte au cadre, 8,3 kg, braquet 48×17, pneus jusqu'à 38 mm pour les pavés. Vendu uniquement en ligne, droits de douane payés à la commande : personne n'aura le même à Paris.",
+    "Prix du soir : 745 $ en promo (849,99 $ plein tarif). Compte autour de 800 € livré, estimation. Tailles 49 à 58 cm, guidon course ou riser au choix."
+   ],
+   "photo": {
+    "src": "state-volt-studio.jpg",
+    "cap": "Volt / Matte Black : noir mat et jaune fluo, le combo de ta photo 4"
+   },
+   "chiffre": {
+    "v": "8,4",
+    "t": "sur 10 · design 9 · poids 9 · rareté 8 · vitesse 8 · quotidien 8 · prix 7"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "745 $ · ≈ 800 € livré"
+     ],
+     [
+      "Poids",
+      "8,3 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061, fourche carbone"
+     ],
+     [
+      "Pneus",
+      "jusqu'à 38 mm"
+     ],
+     [
+      "Freins",
+      "fournis, flip-flop"
+     ],
+     [
+      "Où",
+      "statebicycle.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "le plus beau rapport design / poids / rareté de la galerie ; quatre coloris monochromes."
+    },
+    {
+     "titre": "Contre",
+     "texte": "commande aux États-Unis, retour compliqué si la taille est mauvaise ; jantes de 30 mm, pas hautes."
+    }
+   ],
+   "note": "Mon n° 1. Essaie une taille sur n'importe quel vélo de route avant de commander.",
+   "versus": [
+    {
+     "src": "state-volt-mur.jpg",
+     "cap": "Dehors, photo State"
+    },
+    {
+     "src": "state-bm-roule.jpg",
+     "cap": "Black / Mirror en roulant, photo State"
+    }
+   ]
+  },
+  {
+   "titre": "State robes",
+   "accroche": "Le même cadre en Raw / Black, Black / Mirror et Purple / White.",
+   "paras": [
+    "Raw / Black : l'alu brut de ta photo 2, fourche noire. Black / Mirror : noir brillant, logo miroir, le plus discret. Purple / White : violet profond, pour ceux qui osent.",
+    "Les photos de rue sont celles de State, prises à Tempe ; la pedalroom bleue et verte sont des v2 de propriétaires."
+   ],
+   "photo": {
+    "src": "state-raw-studio.jpg",
+    "cap": "Raw / Black : alu brut, fourche carbone noire"
+   },
+   "versus": [
+    {
+     "src": "state-raw-mur.jpg",
+     "cap": "Raw / Black dehors"
+    },
+    {
+     "src": "state-purple-roule.jpg",
+     "cap": "Purple / White en roulant"
+    }
+   ],
+   "chiffre": {
+    "v": "4",
+    "t": "robes monochromes disponibles ce soir dans ta taille probable (55 cm)."
+   },
+   "liste": [
+    {
+     "titre": "Pour toi",
+     "texte": "Volt si tu veux la photo 4, Raw si tu veux la photo 2, Black / Mirror si tu veux disparaître."
+    },
+    {
+     "titre": "Détail",
+     "texte": "guidon course « compact drops » ou riser large avec grips Vans, même prix."
+    }
+   ],
+   "note": "Ta photo 3 (vert métallisé) n'existe plus chez State : le Green / Gold est épuisé."
+  },
+  {
+   "titre": "FabricBike Aero",
+   "accroche": "Le plus léger de la galerie, et le cadre le plus proche de ton Cervélo.",
+   "paras": [
+    "Alu 6061-T6 triple épaisseur, géométrie de piste aéro, fourche carbone, 7,95 kg en M. Jantes de 30 mm, pneus de 25, freins Promax avant et arrière, flip-flop. Trois tailles.",
+    "679,99 € sur fabricbike.com ce soir (699,99 € chez Decathlon). Trois robes : noir mat et graphite, blanc brillant et noir, indigo et orange."
+   ],
+   "photo": {
+    "src": "fb-aero-noir.jpg",
+    "cap": "Matte Black & Graphite : le plus sobre"
+   },
+   "chiffre": {
+    "v": "8,1",
+    "t": "sur 10 · design 8 · poids 10 · rareté 5 · vitesse 9 · quotidien 7 · prix 9"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "679,99 €"
+     ],
+     [
+      "Poids",
+      "7,95 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061-T6, fourche carbone"
+     ],
+     [
+      "Jantes",
+      "30 mm"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Où",
+      "fabricbike.com, Decathlon"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "7,95 kg pour 680 €, personne ne fait mieux ; la forme aéro que tu aimes."
+    },
+    {
+     "titre": "Contre",
+     "texte": "marque budget, logo visible sur le tube ; on commence à le voir en ville ; aucune photo de rue trouvée."
+    }
+   ],
+   "note": "Mon n° 2. Pour le look roues hautes de tes photos 1 à 3, ajoute une paire 60 mm (≈ 200 €).",
+   "versus": [
+    {
+     "src": "fb-aero-blanc.jpg",
+     "cap": "Glossy White & Black"
+    },
+    {
+     "src": "fb-aero-indigo.jpg",
+     "cap": "Indigo & Orange"
+    }
+   ]
+  },
+  {
+   "titre": "BLB Piovra",
+   "accroche": "Brick Lane Bikes La Piovra ATK : l'alu brut de ta photo 2, avec des jantes hautes.",
+   "paras": [
+    "Cadre alu 6061, fourche carbone conique, moyeux Novatec à grandes flasques, jantes de 40 mm, pneus de 26, 9 kg. Marque de Londres, quasi invisible à Paris.",
+    "860 £ sur bricklanebikes.co.uk (799 £ en promo), soit 849,90 à 945 € dans les boutiques européennes. Noir, Polished Silver, Moss Green."
+   ],
+   "photo": {
+    "src": "blb-studio.jpg",
+    "cap": "Noir mat, photo BLB"
+   },
+   "chiffre": {
+    "v": "7,5",
+    "t": "sur 10 · design 8 · poids 7 · rareté 8 · vitesse 8 · quotidien 7 · prix 6"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "849,90 à 945 €"
+     ],
+     [
+      "Poids",
+      "9 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061, fourche carbone"
+     ],
+     [
+      "Jantes",
+      "40 mm, moyeux Novatec"
+     ],
+     [
+      "Pneus",
+      "26 mm"
+     ],
+     [
+      "Où",
+      "bricklanebikes.co.uk, Bike-Mailorder"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "roues et fourche au-dessus du lot, finition polie qui ressemble à ta photo 2."
+    },
+    {
+     "titre": "Contre",
+     "texte": "un kilo de plus que l'Aero ; prix en livres, douane si tu commandes à Londres."
+    }
+   ],
+   "note": "Le bon choix si le Polished Silver te fait de l'œil : commande-le en Europe, pas au Royaume-Uni.",
+   "versus": [
+    {
+     "src": "blb-rue.jpg",
+     "cap": "La Piovra d'un propriétaire, Pedalroom (Karteu)"
+    },
+    {
+     "src": "blb-rue2.jpg",
+     "cap": "Sur des rails au couchant, Pedalroom (Deythos)"
+    }
+   ]
+  },
+  {
+   "titre": "Dolan",
+   "accroche": "Dolan Pre Cursa : le vrai vélo de piste, et c'est son problème en ville.",
+   "paras": [
+    "Cadre alu 7005 triple épaisseur de 1,5 kg, fourche à lames carbone, roues Alpina. Complet « Alpina » à 799,99 £ sur dolan-bikes.com : avec la TVA et la douane depuis le Royaume-Uni, compte 1 100 à 1 200 € livré, estimation.",
+    "Pneus de 25 mm maximum, et la fourche accepte un frein avant seulement : pas de frein arrière possible. En France il en faut deux."
+   ],
+   "photo": {
+    "src": "dolan-studio.jpg",
+    "cap": "Matt Purple, photo Dolan"
+   },
+   "chiffre": {
+    "v": "7,8",
+    "t": "sur 10 · design 8 · poids 9 · rareté 9 · vitesse 10 · quotidien 3 · prix 6"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "799,99 £ ≈ 1 150 € livré"
+     ],
+     [
+      "Poids",
+      "≈ 7,5 kg (cadre 1,5 kg)"
+     ],
+     [
+      "Cadre",
+      "alu 7005, fourche carbone"
+     ],
+     [
+      "Pneus",
+      "25 mm maximum"
+     ],
+     [
+      "Freins",
+      "avant seulement"
+     ],
+     [
+      "Où",
+      "dolan-bikes.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "le plus racé et le plus rare ; coloris caméléon, violet mat, noir étoilé."
+    },
+    {
+     "titre": "Contre",
+     "texte": "illégal en ville sans frein arrière, dur sur les pavés, import britannique."
+    }
+   ],
+   "note": "Pour la piste ou les crits, pas pour un vélo de tous les jours. Je te le montre parce qu'il est beau.",
+   "versus": [
+    {
+     "src": "dolan-noir.jpg",
+     "cap": "Starlight Black, photo Dolan"
+    },
+    {
+     "src": "dolan-rue.jpg",
+     "cap": "Pre Cursa d'un propriétaire, Pedalroom (carlbondad)"
+    }
+   ]
+  },
+  {
+   "titre": "Cinelli",
+   "accroche": "Cinelli Gazzetta Track : le classique italien, en acier.",
+   "paras": [
+    "Cadre acier Columbus, géométrie de piste traditionnelle, environ 9,5 kg, single speed prêt à rouler, flip-flop. 801 € en promo sur cinelli-milano.com (890 €). Une seule robe cette saison : Grey Sky Morning, bleu clair.",
+    "Ce n'est pas l'aéro de tes photos : tubes ronds, logos Cinelli sur toute la longueur. C'est le nom, et l'acier qui encaisse les pavés."
+   ],
+   "photo": {
+    "src": "cinelli-studio.jpg",
+    "cap": "Grey Sky Morning, photo Cinelli"
+   },
+   "chiffre": {
+    "v": "6,8",
+    "t": "sur 10 · design 7 · poids 6 · rareté 7 · vitesse 6 · quotidien 8 · prix 7"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "801 € (promo)"
+     ],
+     [
+      "Poids",
+      "≈ 9,5 kg"
+     ],
+     [
+      "Cadre",
+      "acier Columbus"
+     ],
+     [
+      "Freins",
+      "avant + arrière"
+     ],
+     [
+      "Robe",
+      "bleu clair"
+     ],
+     [
+      "Où",
+      "cinelli-milano.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "acier confortable, nom mythique, revente facile."
+    },
+    {
+     "titre": "Contre",
+     "texte": "lourd face à l'alu, graphisme chargé, bleu clair seulement."
+    }
+   ],
+   "note": "Si tu veux un vélo qui vieillit bien plus qu'un vélo qui vole.",
+   "versus": [
+    {
+     "src": "cinelli-rue.jpg",
+     "cap": "Gazzetta noir d'un propriétaire, Pedalroom (Sugar)"
+    },
+    {
+     "src": "cinelli-rue2.jpg",
+     "cap": "Gazzetta bleu, guidoline jaune, Pedalroom (justindedios)"
+    }
+   ]
+  },
+  {
+   "titre": "Raval",
+   "accroche": "Santafixie Raval : le moins cher des monochromes, en 30 ou 60 mm.",
+   "paras": [
+    "Cadre et fourche alu 6061, 9,5 kg en jantes 30 mm (589 €) ou 10,5 kg en jantes 60 mm (599 €) : la robe roues hautes de tes photos 1 à 3 pour 600 €. Noir mat, gris mat, blanc, raw.",
+    "Santafixie bloque les robots ce soir : pas de photo officielle, seulement des photos de propriétaires. La marque maison de la plus grosse boutique fixie d'Europe : on en croise."
+   ],
+   "photo": {
+    "src": "raval-rue.jpg",
+    "cap": "Raval gris mat d'un propriétaire, Pedalroom (Neofight)"
+   },
+   "chiffre": {
+    "v": "6,7",
+    "t": "sur 10 · design 7 · poids 6 · rareté 5 · vitesse 7 · quotidien 7 · prix 9"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "589 € (30 mm) · 599 € (60 mm)"
+     ],
+     [
+      "Poids",
+      "9,5 / 10,5 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061"
+     ],
+     [
+      "Jantes",
+      "30 ou 60 mm"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Où",
+      "santafixie.com, Decathlon"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "roues hautes d'origine, prix doux, pièces faciles à trouver."
+    },
+    {
+     "titre": "Contre",
+     "texte": "un kilo de trop en 60 mm, pas rare, pas de fourche carbone."
+    }
+   ],
+   "note": "Le plan B si le budget doit absorber l'antivol et des pneus."
+  },
+  {
+   "titre": "FabricBike Light",
+   "accroche": "FabricBike Light : 470 €, alu, six couleurs. Le prix, pas la rareté.",
+   "paras": [
+    "Cadre alu 6061, environ 8,5 kg (8,45 kg annoncés pour la version Pro), 469,99 € sur fabricbike.com. Nardo Grey, Cayman Green, White, Matte Black, Army Orange, Matte Graphite.",
+    "Tubes ronds, look plus simple que l'Aero. C'est le vélo qu'on voit le plus dans la galerie."
+   ],
+   "photo": {
+    "src": "fb-light-gris.jpg",
+    "cap": "Nardo Grey, photo FabricBike"
+   },
+   "chiffre": {
+    "v": "6,7",
+    "t": "sur 10 · design 6 · poids 8 · rareté 4 · vitesse 7 · quotidien 7 · prix 10"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "469,99 €"
+     ],
+     [
+      "Poids",
+      "≈ 8,5 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Robes",
+      "6"
+     ],
+     [
+      "Où",
+      "fabricbike.com, Decathlon"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "léger pour le prix, couleurs sobres (Nardo Grey, Cayman Green)."
+    },
+    {
+     "titre": "Contre",
+     "texte": "banal, finition simple, pas la silhouette aéro."
+    }
+   ],
+   "note": "Seulement si tu veux garder 700 € pour autre chose.",
+   "versus": [
+    {
+     "src": "fb-light-vert.jpg",
+     "cap": "Cayman Green"
+    },
+    {
+     "src": "fb-light-rue.jpg",
+     "cap": "Light blanc d'un propriétaire, Pedalroom (Xpress-on)"
+    }
+   ]
+  },
+  {
+   "titre": "Fuji",
+   "accroche": "Fuji Feather : l'acier japonais, lignes fines, couleurs sobres.",
+   "paras": [
+    "Cadre acier Reynolds 520, 9,9 kg, flip-flop, 749 € chez Santafixie, beaucoup de tailles en rupture. Midnight Black, Pearl Sage, Brick Red, Ivory Cream, Copper.",
+    "Pas de photo officielle accessible ce soir : les deux photos sont des propriétaires sur Pedalroom (modèles 2010 et 2015, même cadre)."
+   ],
+   "photo": {
+    "src": "fuji-rue.jpg",
+    "cap": "Feather noir d'un propriétaire, Pedalroom (elvnpan)"
+   },
+   "chiffre": {
+    "v": "6,4",
+    "t": "sur 10 · design 7 · poids 5 · rareté 6 · vitesse 6 · quotidien 8 · prix 7"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "749 €"
+     ],
+     [
+      "Poids",
+      "9,9 kg"
+     ],
+     [
+      "Cadre",
+      "acier Reynolds 520"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Robes",
+      "5, sobres"
+     ],
+     [
+      "Où",
+      "santafixie.com (stock)"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "élégant, discret, acier confortable."
+    },
+    {
+     "titre": "Contre",
+     "texte": "le plus lourd des fixies ici, stock aléatoire."
+    }
+   ],
+   "note": "Un beau vélo classique ; pas celui de tes photos."
+  },
+  {
+   "titre": "State 4130",
+   "accroche": "State 4130 Matte Black / Mirror : le chromoly, 495 $, moyeux scellés.",
+   "paras": [
+    "Acier 4130 double épaisseur, moyeux à roulements scellés, environ 9,9 kg, guidon riser ou course. 495 $ en promo (579,99 $), compte autour de 550 € livré, estimation.",
+    "Noir mat, logo miroir : discret. C'est le best-seller de State, donc moins rare que le Black Label."
+   ],
+   "photo": {
+    "src": "state-4130-studio.jpg",
+    "cap": "Matte Black / Mirror, photo State"
+   },
+   "chiffre": {
+    "v": "6,4",
+    "t": "sur 10 · design 7 · poids 5 · rareté 4 · vitesse 6 · quotidien 8 · prix 9"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "495 $ · ≈ 550 € livré"
+     ],
+     [
+      "Poids",
+      "≈ 9,9 kg"
+     ],
+     [
+      "Cadre",
+      "acier 4130"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Moyeux",
+      "roulements scellés"
+     ],
+     [
+      "Où",
+      "statebicycle.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "solide, confortable, bien équipé pour le prix."
+    },
+    {
+     "titre": "Contre",
+     "texte": "deux kilos de plus que l'Aero, on le voit partout."
+    }
+   ],
+   "note": "Le State raisonnable ; le Black Label est le State que tu veux.",
+   "versus": [
+    {
+     "src": "state-4130-rue.jpg",
+     "cap": "4130 d'un propriétaire, Pedalroom (TrashLegs)"
+    },
+    {
+     "src": "state-4130-rue2.jpg",
+     "cap": "Pedalroom (WesleeC)"
+    }
+   ]
+  },
+  {
+   "titre": "Mannheim",
+   "accroche": "Darkside Mannheim : un cadre à 549 €, un montage unique, 1 100 à 1 200 €.",
+   "paras": [
+    "Cadre alu 6061-T6 triple épaisseur, fourche carbone, pneus jusqu'à 32 mm, noir mat ou poli. Le complet Track FB AL est à 1 399 € chez Santafixie, au-dessus de ton plafond ; le cadre seul à 549 € laisse 550 à 650 € pour roues 60 mm, pédalier, freins et cockpit, montés par un vélociste.",
+    "Poids du complet non communiqué par la marque. Photo de rue d'un propriétaire ; pas de photo officielle accessible ce soir."
+   ],
+   "photo": {
+    "src": "mannheim-rue.jpg",
+    "cap": "Mannheim noir d'un propriétaire, Pedalroom (th0m5s)"
+   },
+   "chiffre": {
+    "v": "7,9",
+    "t": "sur 10 · design 9 · poids 7 · rareté 9 · vitesse 8 · quotidien 7 · prix 5"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "cadre 549 € + montage ≈ 1 150 €"
+     ],
+     [
+      "Poids",
+      "non communiqué"
+     ],
+     [
+      "Cadre",
+      "alu 6061-T6, fourche carbone"
+     ],
+     [
+      "Pneus",
+      "jusqu'à 32 mm"
+     ],
+     [
+      "Complet",
+      "1 399 € (hors plafond)"
+     ],
+     [
+      "Où",
+      "santafixie.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "le cadre le plus aéro de la galerie, et tu choisis chaque pièce : personne n'aura le même."
+    },
+    {
+     "titre": "Contre",
+     "texte": "il faut un atelier, deux à trois semaines, et le prix final dépend des pièces."
+    }
+   ],
+   "note": "L'option « vélo qu'on ne voit pas partout » par excellence, si tu acceptes d'attendre."
+  },
+  {
+   "titre": "Cube",
+   "accroche": "Cube Editor ONE : courroie et disques hydrauliques pour 759 €, mais 12 kg.",
+   "paras": [
+    "Single speed à courroie Gates, freins à disque hydrauliques Shimano, cadre alu, 12 kg. 759 € chez Vélo Brival (799 € au catalogue). Zéro entretien, freinage sous la pluie.",
+    "Guidon plat, vert kaki : le look d'un vélo de ville, pas d'un vélo de piste. Je le laisse pour mémoire, c'est le joker « je ne veux plus toucher une chaîne »."
+   ],
+   "photo": {
+    "src": "cube-studio.jpg",
+    "cap": "Editor ONE, photo Cube / Vélo Brival"
+   },
+   "chiffre": {
+    "v": "5,2",
+    "t": "sur 10 · design 5 · poids 2 · rareté 5 · vitesse 5 · quotidien 10 · prix 8"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "759 €"
+     ],
+     [
+      "Poids",
+      "12 kg"
+     ],
+     [
+      "Transmission",
+      "courroie Gates"
+     ],
+     [
+      "Freins",
+      "disques hydrauliques"
+     ],
+     [
+      "Guidon",
+      "plat"
+     ],
+     [
+      "Où",
+      "Vélo Brival, revendeurs Cube"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "aucun entretien, freine sous la pluie, revendeurs partout en France."
+    },
+    {
+     "titre": "Contre",
+     "texte": "4 kg de plus que l'Aero, esthétique urbaine."
+    }
+   ],
+   "note": "Hors de ton goût, dans tes critères de quotidien. À toi de voir.",
+   "versus": [
+    {
+     "src": "cube-detail.jpg",
+     "cap": "La courroie et le disque"
+    },
+    {
+     "src": "cube-studio.jpg",
+     "cap": "Vue de côté"
+    }
+   ]
+  },
+  {
+   "titre": "Au-dessus",
+   "accroche": "Deux vélos juste au-dessus de 1 200 €, pour que tu saches qu'ils existent.",
+   "paras": [
+    "8bar Krzberg (Berlin) : alu triple épaisseur, couleurs au choix, environ 1 362 € en complet. Le site est en panne ce soir ; la photo vient d'un propriétaire (version v4). Schindelhauer Viktor : 1 795 €, 8,4 kg, courroie, le seul vélo léger et sans entretien.",
+    "Dosnoventa et Standert : à partir de 2 900 $ et bien au-delà. Beaux, hors sujet."
+   ],
+   "photo": {
+    "src": "krzberg-rue.jpg",
+    "cap": "8bar Krzberg v4 d'un propriétaire, Pedalroom (horvathmate88)"
+   },
+   "chiffre": {
+    "v": "1 362 €",
+    "t": "le 8bar Krzberg : 160 € au-dessus de ton plafond, le fixie berlinois qu'on ne voit pas à Paris."
+   },
+   "liste": [
+    {
+     "titre": "Si tu montes à 1 400 €",
+     "texte": "le Krzberg devient le concurrent direct du State v3 : plus rare, plus personnalisable, pas plus léger."
+    },
+    {
+     "titre": "Si tu montes à 1 800 €",
+     "texte": "le Viktor, et plus rien d'autre à regarder."
+    }
+   ]
+  },
+  {
+   "titre": "À toi",
+   "accroche": "Dis-moi ce que tu gardes, ce que tu jettes, et pourquoi.",
+   "paras": [
+    "Une phrase par vélo suffit : « trop de logo », « j'aime les roues hautes », « le violet non ». Je relance une sélection avec ce que tu aimes, et je mets de côté un ou deux vélos."
+   ],
+   "etapes": [
+    {
+     "titre": "Garde deux vélos",
+     "texte": "Ceux que tu regarderais encore demain matin."
+    },
+    {
+     "titre": "Dis ce qui te dérange",
+     "texte": "Couleur, roues, guidon, logo, prix : un mot par vélo."
+    },
+    {
+     "titre": "Je relance",
+     "texte": "Nouvelle galerie, mêmes photos de rue quand elles existent, et je vérifie taille et stock des deux gardés."
+    }
+   ],
+   "quiz": {
+    "q": "Ta photo 4 (noir mat, roue et guidoline jaunes), c'est quel vélo de la galerie ?",
+    "options": [
+     "State Black Label v3 Volt / Matte Black",
+     "FabricBike Aero Matte Black",
+     "Cinelli Gazzetta"
+    ],
+    "bonne": 0,
+    "ok": "Oui : même cadre aéro alu, même noir mat, même jaune.",
+    "ko": "Non : c'est le State v3 en Volt / Matte Black."
+   }
+  },
+  {
+   "titre": "Sources",
+   "accroche": "D'où viennent les prix, les poids et les photos.",
+   "paras": [
+    "Prix relevés le 2 décembre 2026 au soir sur statebicycle.com (en dollars), fabricbike.com, bricklanebikes.co.uk, dolan-bikes.com, cinelli-milano.com, velobrival.com, et sur Santafixie pour le Raval, le Feather et le Mannheim (relevé de l'après-midi)."
+   ],
+   "liste": [
+    {
+     "titre": "Photos produit",
+     "texte": "State Bicycle Co., FabricBike, Brick Lane Bikes, Dolan, Cinelli, Cube via Vélo Brival. Usage privé, pour choisir."
+    },
+    {
+     "titre": "Photos de rue",
+     "texte": "Pedalroom : rockysalcito, tfs7, TrashLegs, WesleeC, Karteu, Deythos, Xpress-on, Neofight, smierc20, droberto, elvnpan, justindedios, Sugar, LikiNilsson, carlbondad, th0m5s, horvathmate88."
+    },
+    {
+     "titre": "Poids",
+     "texte": "fiches constructeurs (State, FabricBike, BLB, Dolan, Cube) ; Probikeshop pour le Gazzetta ; Santafixie pour Raval et Feather ; YPC pour le Light Pro."
+    },
+    {
+     "titre": "Estimations",
+     "texte": "prix livrés depuis les États-Unis et le Royaume-Uni (droits, TVA, port) : les miennes, à vérifier au panier."
+    }
+   ]
+  }
+ ],
+ "credits": []
+}
