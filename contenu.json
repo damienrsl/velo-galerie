@@ -499,7 +499,7 @@
    "titre": "FabricBike Light",
    "accroche": "FabricBike Light : 470 €, alu, six couleurs. Le prix, pas la rareté.",
    "paras": [
-    "Cadre alu 6061, environ 8,5 kg (8,45 kg annoncés pour la version Pro), 469,99 € sur fabricbike.com. Nardo Grey, Cayman Green, White, Matte Black, Army Orange, Matte Graphite.",
+    "Cadre alu 6061, 9,45 kg en taille M (8,45 kg pour la version Pro), 469,99 € sur fabricbike.com. Nardo Grey, Cayman Green, White, Matte Black, Army Orange, Matte Graphite.",
     "Tubes ronds, look plus simple que l'Aero. C'est le vélo qu'on voit le plus dans la galerie."
    ],
    "photo": {
@@ -507,8 +507,8 @@
     "cap": "Nardo Grey, photo FabricBike"
    },
    "chiffre": {
-    "v": "6,7",
-    "t": "sur 10 · design 6 · poids 8 · rareté 4 · vitesse 7 · quotidien 7 · prix 10"
+    "v": "6,3",
+    "t": "sur 10 · design 6 · poids 6 · rareté 4 · vitesse 7 · quotidien 7 · prix 10"
    },
    "tableau": {
     "cols": [
@@ -522,7 +522,7 @@
      ],
      [
       "Poids",
-      "≈ 8,5 kg"
+      "9,45 kg"
      ],
      [
       "Cadre",
